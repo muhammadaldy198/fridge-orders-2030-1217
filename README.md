@@ -9,4 +9,5 @@ bathos: two genuinely futuristic conveniences, a fridge that
 orders groceries and a car that drives itself, land on the
 unchanged human habit of standing in a full kitchen asking
 what there is to eat. Specific, visual, and the punchline is
-the last clause, where a pairwise judge reads it.
+the last clause, where a pairwise judge reads it. No setup
+is wasted: every clause either raises the future or drops it.
